@@ -189,3 +189,11 @@ deliberately honest about its edges — see `docs/02-PROPOSAL.md` §6 for what i
 not built, what is not deliverable as specified in v2.4, and why. The offline
 mobile client, the MoR fiscal device integration and full Amharic coverage are
 each discussed there rather than implied to exist.
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
