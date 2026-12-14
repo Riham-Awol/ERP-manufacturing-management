@@ -1,5 +1,18 @@
+<div align="center">
+
 # Aifa Foods Agro-Processing ERP
 
+**Custom Odoo 17 ERP add-ons for an Ethiopian agro-processing manufacturer: production, inventory, quality and sales.**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://erp-manufacturing-management.vercel.app)
+
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+🔗 **Live:** [erp-manufacturing-management.vercel.app](https://erp-manufacturing-management.vercel.app)
+
+</div>
+
+---
 Custom Odoo 17 Community add-ons and proposal documentation for **Yarashoo Agro
 Industry PLC**, trading as **Aifa Foods** — an Ethiopian producer of
 additive-free dried pineapple, mango, tomato and mixed-fruit snacks, sourcing
